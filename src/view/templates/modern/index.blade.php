@@ -8,7 +8,7 @@
 <body>
 
 <div class="header">
-    @if($photo)<img class="header__photo" src="{{ $photo }}" alt="">@endif
+    @if($photo)<div class="header__photo"><img src="{{ $photo }}" alt=""></div>@endif
     <div class="header__title">
         <div class="header__name">{{ mb_strtoupper($profile['name']) }}</div>
         <div class="header__role">{{ $profile['title'] }}</div>
@@ -85,7 +85,7 @@
         <div class="section__title">Experience</div>
         <div class="section__rule"></div>
         @foreach($experience as $item)
-            <table class="item">
+            <table class="item item--experience">
                 <tr>
                 <td class="item__date">{{ $item['from'] }}<br>{{ $item['to'] }}
                     @if($item['duration'])<div class="item__duration">({{ $item['duration'] }})</div>@endif

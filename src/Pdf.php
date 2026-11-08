@@ -8,6 +8,7 @@ use Dompdf\Options;
 class Pdf
 {
     /** Ліва смуга шаблону modern: ширина, висота A4 і колір у частках. */
+    private const RAIL_LEFT = 24.0;
     private const RAIL_WIDTH = 190.0;
     private const RAIL_HEIGHT = 842.0;
     private const RAIL_COLOR = [0.855, 0.898, 0.961];
@@ -100,7 +101,7 @@ class Pdf
                     return;
                 }
 
-                $canvas->filled_rectangle(0, 0, self::RAIL_WIDTH, self::RAIL_HEIGHT, self::RAIL_COLOR);
+                $canvas->filled_rectangle(self::RAIL_LEFT, 0, self::RAIL_WIDTH, self::RAIL_HEIGHT, self::RAIL_COLOR);
             }
         );
     }

@@ -59,13 +59,22 @@ table {
 
 .header__photo {
     position: absolute;
-    top: 14pt;
-    left: 20pt;
-    width: 138pt;
+    top: 0;
+    left: 24pt;
+    width: 190pt;
+    height: 170pt;
+    overflow: hidden;
+}
+
+.header__photo img {
+    position: absolute;
+    top: -14.5pt;
+    left: 0;
+    width: 190pt;
 }
 
 .header__title {
-    margin-left: 190pt;
+    margin-left: 214pt;
     padding: 40pt 26pt 0 16pt;
     text-align: center;
 }
@@ -96,7 +105,7 @@ table {
 .sidebar {
     position: absolute;
     top: 146pt;
-    left: 0;
+    left: 24pt;
     /* dompdf не застосовує box-sizing до абсолютів: 156 + 20 + 14 = 190pt */
     width: 156pt;
     height: 690pt;
@@ -105,7 +114,7 @@ table {
 }
 
 .content {
-    margin-left: 190pt;
+    margin-left: 214pt;
     /* 146 + поле сторінки 24 = низ шапки, ще 10pt — як padding сайдбару,
        щоб Summary і Contacts стояли на одній висоті */
     padding: 156pt 26pt 12pt 16pt;
@@ -216,6 +225,10 @@ table {
     border: 1.2pt solid #8a9bb5;
     border-radius: 4pt;
     background-color: #ffffff;
+}
+
+.item--experience .item__role {
+    font-size: 8pt;
 }
 
 .item__role {
