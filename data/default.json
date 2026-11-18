@@ -7,7 +7,7 @@
         "location": "Santa Cruz de Tenerife, Canary Islands 38006, Spain",
         "email": "Mr.Yurii.T@gmail.com",
         "phone": "+34 613 46 46 99",
-        "summary": "Full-stack engineer and tech lead with 10+ years of designing, building and evolving production systems on Laravel and Vue. I look at the system around a feature, not only at the feature: how it is structured, tested, deployed, monitored and maintained by the team. I automate everything that can be automated — deployments, routine engineering work, quality gates — so the whole team moves faster, not just me. With legacy I prefer incremental migration over rewrites: no code freeze, no big bang, development never stops. I work with AI the same way I work with any external dependency — structured output, schema validation and a controlled pipeline instead of trusting a model to behave. Comfortable owning a product end to end, from database design and architecture to CI/CD, production troubleshooting and the people doing the work."
+        "summary": "Senior full-stack engineer and technical lead with 10+ years in production software, including 8 years with Laravel and 5 with Vue.js. I lead architecture, delivery and production operations for business-critical products, and help teams ship routine work 3–4× faster through AI-assisted workflows and clear engineering standards. My experience spans healthcare systems and a Swiss recruitment platform reaching 100,000+ monthly visits, with a focus on reliable releases, incremental modernization and measurable product outcomes."
     },
     "contacts": [
         {
@@ -65,14 +65,12 @@
             "from": "Mar 2024",
             "to": "Present",
             "items": [
-                "Own the key technical decisions and the architecture direction, and align the team around common goals",
-                "Responsible for release strategy and production health — rollout, rollback, bottlenecks between Nginx, PHP-FPM, Laravel, queues and external services",
-                "Run the AI infrastructure of the platform: self-hosted models behind vLLM and LiteLLM, document processing and OCR pipelines, structured output with schema validation",
-                "Responsible search and AI matching, parsing, and population data with complecs OCR and AI flow",
-                "Define engineering standards — linters, code style, review rules, agents and workflows — which lets AI take over a large share of routine work and speeds it up 3–4 times",
-                "Own the QA strategy: test coverage matrix for business-critical flows",
-                "Drive the gradual Vue 2 to Vue 3 migration with the Strangler Fig approach, without a code freeze",
-                "Mentor the team, improve workflows and processes, and facilitate meetings that end with decisions"
+                "Set technical direction and align the team on architecture and delivery priorities.",
+                "Owned release strategy and production reliability across Nginx, PHP-FPM, Laravel, queues and external services.",
+                "Built AI document-processing and OCR pipelines with self-hosted models served through vLLM and LiteLLM, using schema validation for structured outputs.",
+                "Established code standards, review rules and AI-assisted workflows that made routine engineering work 3–4× faster.",
+                "Introduced a QA coverage matrix for business-critical flows and led a gradual Vue 2 to Vue 3 migration without a code freeze.",
+                "Mentored engineers and improved team workflows to turn discussions into clear technical decisions."
             ]
         },
         {
@@ -82,11 +80,11 @@
             "from": "Feb 2022",
             "to": "Mar 2024",
             "items": [
-                "Developed and maintained a CRM for healthcare providers covering caregiver services, invoicing, claims and payment processes",
-                "Implemented data sharing between healthcare providers and insurance companies using the 837 and 835 standarts",
-                "Owned the engineering setup of the project: CI/CD, git-flow, testing, code style and security",
-                "Integrated and supported external services — Mailgun, MS Graph — together with queued jobs and scheduled tasks",
-                "Worked with the team on a new claims system and on the interaction between clients, caregivers and companies"
+                "Developed a healthcare CRM for caregiver services, invoicing, claims and payment workflows.",
+                "Implemented provider–insurer data exchange using the X12 837 claims and 835 remittance standards.",
+                "Established CI/CD, Git Flow, testing, code-style and security practices for the project.",
+                "Integrated Mailgun and Microsoft Graph with queued jobs and scheduled tasks.",
+                "Contributed to a claims-processing system that improved coordination among clients, caregivers and healthcare providers."
             ]
         },
         {
@@ -96,12 +94,12 @@
             "from": "Apr 2020",
             "to": "Jan 2022",
             "items": [
-                "Responsible for a separate service of the Rocken CRM ecosystem that gave candidates and companies access to their own profiles, built on a microservice architecture in Docker on DigitalOcean; Rocken is now among the top 3 job search sites in Switzerland",
-                "Designed the database and application architecture, backend and frontend",
-                "Set up CI/CD with zero-downtime deployment and introduced GitFlow as the team workflow",
-                "Gathered and interviewed the team, mentored developers and consulted on technical decisions",
-                "Delivered a standalone CRM for a network of Porsche showrooms in Switzerland — from the owner's idea to structure, UX and release",
-                "Contributed to open source"
+                "Built a candidate and employer profile service for Rocken, a Docker-based microservice platform on DigitalOcean; the recruitment site reached the top three in Switzerland and 100,000+ monthly visits.",
+                "Designed the application and database architecture across backend and frontend components.",
+                "Introduced Git Flow and CI/CD with zero-downtime deployments to support more reliable releases.",
+                "Helped build and mentor the team, contributing to technical decisions and developer growth.",
+                "Delivered a standalone CRM for a Swiss Porsche showroom network, taking it from initial concept through UX and release.",
+                "Contributed improvements to open-source projects."
             ]
         },
         {
@@ -110,7 +108,7 @@
             "location": "Remote",
             "from": "Aug 2019",
             "to": "Apr 2020",
-            "summary": "Developed a large CRM and a PWA. Delivered an SPA built around third-party APIs, and was responsible for its frontend architecture while working closely with the team.",
+            "summary": "Delivered a large CRM, a PWA and an API-driven SPA, owning frontend architecture in close collaboration with the team.",
             "items": []
         },
         {
@@ -120,10 +118,10 @@
             "from": "Apr 2013",
             "to": "Jul 2019",
             "items": [
-                "Built and supported online stores on various CMS and PHP frameworks, from small catalogues to shops with thousands of products",
-                "Responsible for the full cycle of each project: requirements, data structure, backend, frontend, deployment and further support",
-                "Integrated payment providers, delivery services, and import and export of product data",
-                "Worked directly with business owners, translated their ideas into requirements and advised on technical options"
+                "Built and supported online stores ranging from small catalogues to shops with thousands of products.",
+                "Delivered projects end to end, from requirements and data modelling to backend, frontend, deployment and ongoing support.",
+                "Integrated payment and delivery providers, plus product-data import and export workflows.",
+                "Worked directly with business owners to turn ideas into requirements and practical technical plans."
             ]
         }
     ],
@@ -159,9 +157,11 @@
     ],
     "skills": {
         "top": [
-            "Laravel - 8 Years",
-            "Vue.js - 5 Years",
-            "RDBMS - 10 Years"
+            "Laravel — 10 years",
+            "PHP — 10+ years",
+            "Vue.js — 7+ years",
+            "Docker & CI/CD",
+            "SQL and relational databases"
         ],
         "groups": {
             "Backend": [
@@ -184,25 +184,25 @@
                 "Webpack",
                 "Vite"
             ],
-            "AI": [
-                "AI integration",
-                "LLM",
-                "Claude",
-                "Codex"
-            ],
-            "Infrastructure": [
+            "Infrastructure & DevOps": [
                 "Docker",
                 "Docker Swarm",
                 "Nginx",
                 "GitLab CI/CD",
                 "Git"
             ],
-            "Data": [
+            "Databases & Search": [
                 "MySQL",
                 "PostgreSQL",
                 "MongoDB",
                 "Redis",
                 "Elasticsearch"
+            ],
+            "AI": [
+                "AI integration",
+                "LLM",
+                "Claude",
+                "Codex"
             ]
         },
         "familiar": [

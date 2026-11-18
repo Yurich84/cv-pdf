@@ -7,7 +7,7 @@
         "location": "Santa Cruz de Tenerife, Canary Islands 38006, Spain",
         "email": "Mr.Yurii.T@gmail.com",
         "phone": "+34 613 46 46 99",
-        "summary": "Full-stack engineer and tech lead with 10+ years of building production systems on Laravel and Vue. I own products end to end — architecture, CI/CD, AI pipelines and the team — and automate everything that slows people down."
+        "summary": "Senior Laravel/Vue.js engineer and tech lead with 10+ years in production software (8 years Laravel, 5 Vue.js). Contributed to a Swiss recruitment platform that reached 100,000+ monthly visits and made routine engineering work 3–4× faster with AI-assisted workflows."
     },
     "contacts": [
         {
@@ -65,10 +65,10 @@
             "from": "Mar 2024",
             "to": "Present",
             "items": [
-                "Own architecture, release strategy and production health",
-                "Run AI infrastructure: vLLM, LiteLLM, OCR pipelines, matching",
-                "Agent workflows and code standards: routine work 3–4× faster",
-                "Vue 2 → Vue 3 migration without a code freeze; mentoring"
+                "Set architecture, release strategy and production reliability across Laravel, PHP-FPM, queues and external services.",
+                "Built self-hosted AI/OCR pipelines with vLLM and LiteLLM; added schema-validated structured outputs.",
+                "Introduced engineering standards and AI-assisted workflows that made routine work 3–4× faster.",
+                "Led business-critical QA planning and a Vue 2 → Vue 3 migration without a code freeze; mentored the team."
             ]
         },
         {
@@ -78,9 +78,9 @@
             "from": "Feb 2022",
             "to": "Mar 2024",
             "items": [
-                "Healthcare CRM: claims, invoicing, Accounts Receivable",
-                "Provider–insurer data exchange via 837 / 835 standards",
-                "Owned CI/CD, git-flow, testing, code style and security"
+                "Built healthcare CRM workflows for caregiver services, invoicing, claims and payments.",
+                "Implemented X12 837 claims and 835 remittance data exchange between providers and insurers.",
+                "Established CI/CD, Git Flow, testing, code-style and security practices; integrated Mailgun and Microsoft Graph."
             ]
         },
         {
@@ -90,8 +90,9 @@
             "from": "Apr 2020",
             "to": "Jan 2022",
             "items": [
-                "Led a Rocken (top-3 Swiss job site), zero-downtime CI/CD",
-                "Built the team; delivered a CRM for Porsche showrooms"
+                "Built Rocken services on Docker and DigitalOcean; the Swiss recruitment platform reached the top three and 100,000+ monthly visits.",
+                "Introduced Git Flow and zero-downtime CI/CD; helped build and mentor the team.",
+                "Designed and shipped a CRM for a Swiss Porsche showroom network, from concept through release."
             ]
         },
         {
@@ -100,7 +101,7 @@
             "location": "Remote",
             "from": "Aug 2019",
             "to": "Apr 2020",
-            "summary": "Large CRM, PWA and API-driven SPA; owned the frontend architecture.",
+            "summary": "Delivered a large CRM, PWA and API-driven SPA; owned frontend architecture.",
             "items": []
         },
         {
@@ -109,7 +110,10 @@
             "location": "Remote",
             "from": "Apr 2013",
             "to": "Jul 2019",
-            "items": [],
+            "items": [
+                "Built and supported online stores with up to thousands of products, delivering end to end.",
+                "Integrated payment and delivery providers and product-data import/export; worked directly with business owners."
+            ],
             "summary": "Online stores and business sites end to end, incl. payment integrations."
         }
     ],
@@ -145,9 +149,11 @@
     ],
     "skills": {
         "top": [
-            "Laravel - 8 Years",
-            "Vue.js - 5 Years",
-            "RDBMS - 10 Years"
+            "Laravel — 8 years",
+            "PHP",
+            "Vue.js — 5 years",
+            "Docker & CI/CD",
+            "SQL and relational databases"
         ],
         "groups": {
             "Backend": [
@@ -170,25 +176,25 @@
                 "Webpack",
                 "Vite"
             ],
-            "AI": [
-                "AI integration",
-                "LLM",
-                "Claude",
-                "Codex"
-            ],
-            "Infrastructure": [
+            "Infrastructure & DevOps": [
                 "Docker",
                 "Docker Swarm",
                 "Nginx",
                 "GitLab CI/CD",
                 "Git"
             ],
-            "Data": [
+            "Databases & Search": [
                 "MySQL",
                 "PostgreSQL",
                 "MongoDB",
                 "Redis",
                 "Elasticsearch"
+            ],
+            "AI": [
+                "AI integration",
+                "LLM",
+                "Claude",
+                "Codex"
             ]
         },
         "familiar": [
