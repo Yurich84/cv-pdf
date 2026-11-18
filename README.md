@@ -27,12 +27,16 @@ php pdf.php                           # classic + default, файл у pdf/
 php pdf.php modern                    # інший шаблон
 php pdf.php --data=backend            # інша версія даних
 php pdf.php modern --data=backend ~/Desktop/CV.pdf
+php pdf.php modern --input=./custom.json --output=~/Desktop/CV.pdf
+php pdf.php modern --input ./custom.json --output ~/Desktop/CV.pdf
 php pdf.php --help                    # список шаблонів і версій
 ```
 
-Аргументи розпізнаються за виглядом, а не за позицією: `*.pdf` — це шлях до
-файлу, решта — шаблон. Версія даних іде прапорцем `--data=`, бо на вигляд не
-відрізняється від імені шаблону.
+The template is positional. Use `--data=version` to select a bundled file from
+`data/`, or `--input path.json` to load a JSON file from any location. These
+options are mutually exclusive. Set the destination with `--output path.pdf`;
+a positional `.pdf` path remains supported for existing commands. The input
+JSON uses the same schema as files in `data/`.
 
 Скрипт друкує шлях до створеного файлу. За замовчуванням це
 `pdf/CV_<шаблон>_<дата>_<час>.pdf` (для не-типової версії —
@@ -65,8 +69,9 @@ php -S localhost:8000
 
 ## Де правити вміст
 
-Резюме — у `data/<версія>.json`, портфоліо — окремо в
-`data/shared/portfolio.json`.
+CV versions and custom `--input` files use the same JSON schema. Add a
+top-level `portfolio` array to a JSON file to include projects; when the key is
+omitted, no portfolio is rendered.
 
 Версія CV (`data/default.json`):
 
@@ -88,10 +93,8 @@ php -S localhost:8000
 Обидва шаблони виводять тексти як є. Стислі формулювання, щоб `modern`
 вміщався на одну сторінку, лежать в окремій версії `data/short.json`.
 
-Портфоліо (`data/shared/portfolio.json`) — масив проєктів із ключами
-`title`, `image`, `stack[]`, `text[]`. Файл один на всі версії, бо проєкти
-не підлаштовуються під вакансію. Виводить його тільки `modern`; якщо файлу
-немає, секція просто не рендериться.
+The optional top-level `portfolio` value is an array of projects with `title`,
+`image`, `stack[]`, and `text[]` keys. Only `modern` renders it.
 
 Пропущені ключі підставляє `Cv.php` порожніми значеннями, тому шаблон не
 впаде через недописане поле — але й не покаже те, чого в JSON немає.
@@ -197,7 +200,6 @@ index.php                     прев'ю в браузері
 pdf.php                       генерація PDF
 data/
   default.json                дані резюме (версія під вакансію)
-  shared/portfolio.json       проєкти, спільні для всіх версій
 src/
   Html.php                    рендер Blade + вшивання CSS і картинок
   Pdf.php                     dompdf

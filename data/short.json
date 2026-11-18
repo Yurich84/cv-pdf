@@ -22,8 +22,8 @@
         },
         {
             "icon": "envelope",
-            "text": "Yurich84@gmail.com",
-            "url": "mailto:Yurich84@gmail.com"
+            "text": "mr.yurii.t@gmail.com",
+            "url": "mailto:mr.yurii.t@gmail.com"
         },
         {
             "icon": "telegram",
@@ -66,9 +66,9 @@
             "to": "Present",
             "items": [
                 "Own architecture, release strategy and production health",
-                "Run AI infrastructure: vLLM, LiteLLM, OCR pipelines, AI matching",
+                "Run AI infrastructure: vLLM, LiteLLM, OCR pipelines, matching",
                 "Agent workflows and code standards: routine work 3–4× faster",
-                "Vue 2 → Vue 3 migration without a code freeze; team mentoring"
+                "Vue 2 → Vue 3 migration without a code freeze; mentoring"
             ]
         },
         {
@@ -78,7 +78,7 @@
             "from": "Feb 2022",
             "to": "Mar 2024",
             "items": [
-                "Healthcare CRM: claims, invoicing, Accounts Receivable domain",
+                "Healthcare CRM: claims, invoicing, Accounts Receivable",
                 "Provider–insurer data exchange via 837 / 835 standards",
                 "Owned CI/CD, git-flow, testing, code style and security"
             ]
@@ -90,7 +90,7 @@
             "from": "Apr 2020",
             "to": "Jan 2022",
             "items": [
-                "Led a Rocken service (top-3 Swiss job site), zero-downtime CI/CD",
+                "Led a Rocken (top-3 Swiss job site), zero-downtime CI/CD",
                 "Built the team; delivered a CRM for Porsche showrooms"
             ]
         },

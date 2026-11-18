@@ -19,9 +19,9 @@ class Pdf
     private string $version;
     private string $fileName;
 
-    public function __construct(?string $template = null, ?string $version = null, ?string $fileName = null)
+    public function __construct(?string $template = null, ?string $version = null, ?string $fileName = null, ?string $inputFile = null)
     {
-        $this->html = new Html($template, $version);
+        $this->html = new Html($template, $version, $inputFile);
         $this->template = $this->html->template();
         $this->version = $this->html->version();
 

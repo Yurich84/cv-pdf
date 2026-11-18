@@ -22,8 +22,8 @@
         },
         {
             "icon": "envelope",
-            "text": "Yurich84@gmail.com",
-            "url": "mailto:Yurich84@gmail.com"
+            "text": "mr.yurii.t@gmail.com",
+            "url": "mailto:mr.yurii.t@gmail.com"
         },
         {
             "icon": "telegram",
@@ -83,7 +83,6 @@
             "to": "Mar 2024",
             "items": [
                 "Developed and maintained a CRM for healthcare providers covering caregiver services, invoicing, claims and payment processes",
-                "Responsible for the Accounts Receivable domain, including a dashboard that gave the company control over its financial flow",
                 "Implemented data sharing between healthcare providers and insurance companies using the 837 and 835 standarts",
                 "Owned the engineering setup of the project: CI/CD, git-flow, testing, code style and security",
                 "Integrated and supported external services — Mailgun, MS Graph — together with queued jobs and scheduled tasks",
@@ -124,8 +123,7 @@
                 "Built and supported online stores on various CMS and PHP frameworks, from small catalogues to shops with thousands of products",
                 "Responsible for the full cycle of each project: requirements, data structure, backend, frontend, deployment and further support",
                 "Integrated payment providers, delivery services, and import and export of product data",
-                "Worked directly with business owners, translated their ideas into requirements and advised on technical options",
-                "Maintained and refactored inherited codebases, and migrated legacy projects to newer platforms"
+                "Worked directly with business owners, translated their ideas into requirements and advised on technical options"
             ]
         }
     ],

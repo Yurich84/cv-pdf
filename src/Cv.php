@@ -14,9 +14,8 @@ namespace CvPdf;
  * або query-параметр), ніколи не підставляється у шлях напряму: спершу воно
  * має знайтися серед імен реальних файлів.
  *
- * Портфоліо лежить окремо, у data/shared/portfolio.json, і спільне для всіх
- * версій: проєкти не підлаштовуються під вакансію, змінюється лише резюме.
- * Версії — це файли верхнього рівня, тому підтека shared/ у glob не потрапляє.
+ * Portfolio projects are optional and are read from the top-level `portfolio`
+ * key in the selected JSON file.
  *
  * Значення за замовчуванням проставляються тут, а не в шаблонах: шаблони
  * читають ключі без перевірок, тож руками дописана версія не повинна
@@ -27,8 +26,6 @@ class Cv
     const DEFAULT = 'default';
 
     private const DIR = __DIR__ . '/../data';
-
-    private const PORTFOLIO_FILE = self::DIR . '/shared/portfolio.json';
 
     private const PROFILE_DEFAULTS = [
         'name' => '',
@@ -94,23 +91,38 @@ class Cv
     ) {
     }
 
-    public static function load(?string $version = null): self
+    public static function load(?string $version = null, ?string $inputFile = null): self
     {
-        $version = self::resolve($version);
-        $raw = file_get_contents(self::path($version));
+        if ($inputFile === null) {
+            $version = self::resolve($version);
+            $path = self::path($version);
+        } else {
+            $path = realpath($inputFile);
+
+            if ($path === false || ! is_file($path) || ! is_readable($path)) {
+                throw new \InvalidArgumentException(sprintf('JSON input "%s" does not exist or cannot be read.', $inputFile));
+            }
+
+            $version = pathinfo($path, PATHINFO_FILENAME) ?: 'custom';
+        }
+
+        $raw = @file_get_contents($path);
+        if ($raw === false) {
+            throw new \InvalidArgumentException(sprintf('Could not read JSON input "%s".', $path));
+        }
 
         try {
             $data = json_decode($raw, true, 512, JSON_THROW_ON_ERROR);
         } catch (\JsonException $e) {
             throw new \InvalidArgumentException(sprintf(
-                'Версія "%s": некоректний JSON — %s',
-                $version,
+                'JSON input "%s" is invalid: %s',
+                $path,
                 $e->getMessage()
             ));
         }
 
         if (! is_array($data)) {
-            throw new \InvalidArgumentException(sprintf('Версія "%s": очікувався об\'єкт у корені файлу.', $version));
+            throw new \InvalidArgumentException(sprintf('JSON input "%s" must contain an object at the root.', $path));
         }
 
         return new self($version, $data);
@@ -205,23 +217,13 @@ class Cv
     }
 
     /**
-     * Спільне для всіх версій портфоліо. Файл необов'язковий: без нього
-     * modern просто рендериться без секції проєктів, а classic її й так
-     * не виводить. А от зламаний JSON — це помилка, і про неї краще знати.
+     * Load projects only when the selected JSON explicitly provides the key.
      */
     public function portfolio(): array
     {
-        if (! is_file(self::PORTFOLIO_FILE)) {
-            return [];
-        }
-
-        try {
-            $projects = json_decode((string) file_get_contents(self::PORTFOLIO_FILE), true, 512, JSON_THROW_ON_ERROR);
-        } catch (\JsonException $e) {
-            throw new \InvalidArgumentException('data/shared/portfolio.json: некоректний JSON — ' . $e->getMessage());
-        }
-
-        return self::fillEach($projects, self::PORTFOLIO_DEFAULTS);
+        return array_key_exists('portfolio', $this->data)
+            ? self::fillEach($this->data['portfolio'], self::PORTFOLIO_DEFAULTS)
+            : [];
     }
 
     public function skills(): Skills

@@ -10,10 +10,10 @@ class Html
     private string $template;
     private Cv $cv;
 
-    public function __construct(?string $template = null, ?string $version = null)
+    public function __construct(?string $template = null, ?string $version = null, ?string $inputFile = null)
     {
         $this->template = Template::resolve($template);
-        $this->cv = Cv::load($version);
+        $this->cv = Cv::load($version, $inputFile);
 
         $cache = __DIR__ . '/view/cache';
 
