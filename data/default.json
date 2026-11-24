@@ -7,7 +7,7 @@
         "location": "Santa Cruz de Tenerife, Canary Islands 38006, Spain",
         "email": "Mr.Yurii.T@gmail.com",
         "phone": "+34 613 46 46 99",
-        "summary": "Senior full-stack engineer and technical lead with 10+ years in production software, including 8 years with Laravel and 5 with Vue.js. I lead architecture, delivery and production operations for business-critical products, and help teams ship routine work 3–4× faster through AI-assisted workflows and clear engineering standards. My experience spans healthcare systems and a Swiss recruitment platform reaching 100,000+ monthly visits, with a focus on reliable releases, incremental modernization and measurable product outcomes."
+        "summary": "Senior full-stack engineer and technical lead with 10+ years in production software, including 10 years with Laravel and 7 with Vue.js. I lead architecture, delivery and production operations for business-critical products, and help teams ship routine work 3–4× faster through AI-assisted workflows and clear engineering standards. My experience spans healthcare systems and Rocken, one of Switzerland’s top three job search platforms, with a focus on reliable releases, incremental modernization and measurable product outcomes."
     },
     "contacts": [
         {
@@ -187,6 +187,9 @@
             "Infrastructure & DevOps": [
                 "Docker",
                 "Docker Swarm",
+                "Grafana",
+                "Loki",
+                "Prometheus",
                 "Nginx",
                 "GitLab CI/CD",
                 "Git"
@@ -200,7 +203,9 @@
             ],
             "AI": [
                 "AI integration",
+                "Vector DB",
                 "LLM",
+                "RAG",
                 "Claude",
                 "Codex"
             ]
