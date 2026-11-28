@@ -184,6 +184,13 @@
                 "Webpack",
                 "Vite"
             ],
+            "Testing": [
+                "Pest",
+                "PhpUnit"
+                "Playwright",
+                "TestRail",
+                "TDD"
+            ],
             "Infrastructure & DevOps": [
                 "Docker",
                 "Docker Swarm",
@@ -192,14 +199,19 @@
                 "Prometheus",
                 "Nginx",
                 "GitLab CI/CD",
-                "Git"
+                "Git",
+                "Cloudes",
+                "AWS",
+                "Azure",
+                "DigitalOcean"
             ],
             "Databases & Search": [
                 "MySQL",
                 "PostgreSQL",
                 "MongoDB",
                 "Redis",
-                "Elasticsearch"
+                "Elasticsearch",
+                "Clickhouse"
             ],
             "AI": [
                 "AI integration",
