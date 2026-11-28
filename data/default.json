@@ -186,7 +186,8 @@
             ],
             "Testing": [
                 "Pest",
-                "PhpUnit"
+                "PhpUnit",
+                "Vitest",
                 "Playwright",
                 "TestRail",
                 "TDD"
